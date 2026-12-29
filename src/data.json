@@ -1,0 +1,289 @@
+[
+  {
+    "question": "What is the primary greenhouse gas responsible for human-induced climate change?",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"],
+    "answer": "Carbon dioxide",
+    "difficulty": "easy",
+    "explanation": "Carbon dioxide is released mainly through burning fossil fuels and deforestation. It traps heat in the atmosphere, contributing significantly to global warming."
+  },
+  {
+    "question": "Which of the following is a renewable energy source?",
+    "options": ["Coal", "Natural gas", "Solar power", "Nuclear fuel"],
+    "answer": "Solar power",
+    "difficulty": "easy",
+    "explanation": "Solar power comes from the sun, which is an infinite and naturally replenishing source. Coal and natural gas are fossil fuels that take millions of years to form."
+  },
+  {
+    "question": "What does the 'R' in the 3 R's of sustainability stand for?",
+    "options": ["Reduce, Reuse, Recycle", "Repair, Renew, Restore", "Rethink, Repack, Rebuild", "Rotate, Refresh, Restock"],
+    "answer": "Reduce, Reuse, Recycle",
+    "difficulty": "easy",
+    "explanation": "Reduce means buying and using less. Reuse means finding new purposes for old items. Recycle means turning waste into new materials. All three help cut down on landfill waste."
+  },
+  {
+    "question": "Which action saves the most water at home?",
+    "options": ["Turning off the tap while brushing teeth", "Using a dishwasher instead of hand washing", "Taking a 5-minute shower instead of a bath", "Drinking tap water instead of bottled water"],
+    "answer": "Taking a 5-minute shower instead of a bath",
+    "difficulty": "easy",
+    "explanation": "A full bath uses around 130 liters of water while a 5-minute shower uses about 45 liters. Small swaps like this add up to thousands of liters saved each year."
+  },
+  {
+    "question": "What is composting?",
+    "options": ["Burning waste to create energy", "Breaking down organic waste into nutrient-rich soil", "Filtering plastic from ocean water", "Recycling glass into new bottles"],
+    "answer": "Breaking down organic waste into nutrient-rich soil",
+    "difficulty": "easy",
+    "explanation": "Composting turns food scraps and yard waste into rich fertilizer for plants. It keeps organic waste out of landfills where it would release methane, a powerful greenhouse gas."
+  },
+  {
+    "question": "What type of bag is most environmentally friendly for grocery shopping?",
+    "options": ["Plastic bag", "Paper bag", "Reusable cloth bag", "Biodegradable plastic bag"],
+    "answer": "Reusable cloth bag",
+    "difficulty": "easy",
+    "explanation": "A reusable cloth bag can replace hundreds of single-use plastic bags over its lifetime. Plastic bags take hundreds of years to break down and often end up harming wildlife."
+  },
+  {
+    "question": "Which light bulb type uses the least energy?",
+    "options": ["Incandescent", "Halogen", "Fluorescent", "LED"],
+    "answer": "LED",
+    "difficulty": "easy",
+    "explanation": "LED bulbs use up to 90% less energy than traditional incandescent bulbs and last much longer. Switching to LEDs is one of the easiest ways to cut your electricity use."
+  },
+  {
+    "question": "What does 'food miles' mean?",
+    "options": ["The calories burned cooking food", "How far food travels from farm to your plate", "The distance you walk to a grocery store", "The shelf life of packaged food"],
+    "answer": "How far food travels from farm to your plate",
+    "difficulty": "easy",
+    "explanation": "The farther food travels, the more fuel is burned transporting it. Buying local produce reduces food miles and supports local farmers while cutting carbon emissions."
+  },
+  {
+    "question": "Which is the most sustainable protein source?",
+    "options": ["Beef", "Pork", "Chicken", "Lentils"],
+    "answer": "Lentils",
+    "difficulty": "easy",
+    "explanation": "Lentils and other legumes produce far fewer greenhouse gases than meat and require much less land and water. Eating more plant-based foods is one of the biggest ways to reduce your environmental impact."
+  },
+  {
+    "question": "What is the purpose of a carbon footprint?",
+    "options": ["To measure how fast a car drives", "To track total greenhouse gas emissions caused by a person or product", "To calculate how many trees are in a forest", "To measure air quality in cities"],
+    "answer": "To track total greenhouse gas emissions caused by a person or product",
+    "difficulty": "easy",
+    "explanation": "A carbon footprint measures the total greenhouse gases your actions produce. Knowing yours helps you find ways to live more sustainably and reduce your impact on the climate."
+  },
+  {
+    "question": "Approximately how long does a plastic straw take to decompose?",
+    "options": ["2 years", "20 years", "200 years", "2000 years"],
+    "answer": "200 years",
+    "difficulty": "medium",
+    "explanation": "Plastic straws can take up to 200 years to break down, and even then they become microplastics. Switching to metal, bamboo, or paper straws is a simple swap that helps protect oceans."
+  },
+  {
+    "question": "What percentage of the world's freshwater is accessible for human use?",
+    "options": ["70%", "30%", "10%", "Less than 1%"],
+    "answer": "Less than 1%",
+    "difficulty": "medium",
+    "explanation": "While 70% of Earth is covered in water, 97% is saltwater. Of the remaining freshwater, most is locked in glaciers. Less than 1% is readily available for drinking and agriculture."
+  },
+  {
+    "question": "What is 'fast fashion' and why is it a sustainability problem?",
+    "options": ["Clothes that dry quickly — uses too much electricity", "Cheap trendy clothing made quickly — creates massive textile waste", "Athletic wear made for speed — uses petroleum-based fibers", "Designer fashion sold fast — encourages overconsumption of luxury goods"],
+    "answer": "Cheap trendy clothing made quickly — creates massive textile waste",
+    "difficulty": "medium",
+    "explanation": "Fast fashion produces cheap clothes at high speed, leading people to discard them quickly. The fashion industry produces 10% of global carbon emissions and massive amounts of water pollution and textile waste."
+  },
+  {
+    "question": "Which transportation method produces the least CO2 per passenger?",
+    "options": ["Flying", "Driving alone", "Taking a train", "Riding a cruise ship"],
+    "answer": "Taking a train",
+    "difficulty": "medium",
+    "explanation": "Trains are one of the most efficient ways to travel long distances. Per passenger, trains produce about 6x less CO2 than flying and significantly less than driving solo."
+  },
+  {
+    "question": "What is the Great Pacific Garbage Patch?",
+    "options": ["A landfill built on an island in the Pacific", "A massive collection of plastic debris floating in the ocean", "An area of ocean with no marine life", "A region where oil spills have polluted the water"],
+    "answer": "A massive collection of plastic debris floating in the ocean",
+    "difficulty": "medium",
+    "explanation": "The Great Pacific Garbage Patch is a massive accumulation of plastic waste, twice the size of Texas, floating between Hawaii and California. It harms marine life and enters the food chain."
+  },
+  {
+    "question": "What is 'greenwashing'?",
+    "options": ["Washing clothes in cold water to save energy", "When companies falsely claim their products are eco-friendly", "A method of cleaning pollution from rivers", "Using green-colored packaging for recycled products"],
+    "answer": "When companies falsely claim their products are eco-friendly",
+    "difficulty": "medium",
+    "explanation": "Greenwashing is when brands use misleading marketing to appear environmentally friendly without making real changes. Learning to spot it helps you make genuinely sustainable choices."
+  },
+  {
+    "question": "Which part of food production uses the most water globally?",
+    "options": ["Packaging", "Transportation", "Agriculture", "Retail refrigeration"],
+    "answer": "Agriculture",
+    "difficulty": "medium",
+    "explanation": "Agriculture accounts for about 70% of global freshwater use. Growing crops and raising livestock requires enormous amounts of water, making food choices one of the biggest levers for water conservation."
+  },
+  {
+    "question": "What is a heat island effect in cities?",
+    "options": ["When cities experience more humidity than rural areas", "When urban areas become significantly warmer than surrounding rural areas", "When tropical cities attract more tourists in summer", "When industrial areas trap smog between buildings"],
+    "answer": "When urban areas become significantly warmer than surrounding rural areas",
+    "difficulty": "medium",
+    "explanation": "Cities absorb and retain heat through concrete, asphalt, and buildings. Planting trees, creating green roofs, and using light-colored surfaces can cool cities and reduce air conditioning energy use."
+  },
+  {
+    "question": "How much of the world's electricity currently comes from renewable sources?",
+    "options": ["About 5%", "About 15%", "About 30%", "About 60%"],
+    "answer": "About 30%",
+    "difficulty": "medium",
+    "explanation": "Renewables now supply roughly 30% of global electricity and the share is growing fast. Solar and wind are the fastest expanding sources, making clean energy increasingly accessible worldwide."
+  },
+  {
+    "question": "What is the most recycled material in the world?",
+    "options": ["Plastic", "Glass", "Paper", "Steel"],
+    "answer": "Steel",
+    "difficulty": "medium",
+    "explanation": "Steel is the most recycled material on Earth. It can be recycled indefinitely without losing quality, and recycling steel uses 75% less energy than making it from raw materials."
+  },
+  {
+    "question": "What is a carbon offset?",
+    "options": ["A tax on carbon-heavy industries", "A way to compensate for emissions by funding environmental projects", "A machine that removes CO2 from the air", "A label on products showing their carbon content"],
+    "answer": "A way to compensate for emissions by funding environmental projects",
+    "difficulty": "medium",
+    "explanation": "Carbon offsets let individuals or companies fund projects like reforestation or renewable energy to balance out their emissions. While useful, reducing emissions directly is always more effective."
+  },
+  {
+    "question": "What is agroforestry?",
+    "options": ["Farming crops underground to conserve water", "Integrating trees and shrubs into crop and livestock systems", "Using robots to automate agricultural harvesting", "Growing food exclusively in urban vertical farms"],
+    "answer": "Integrating trees and shrubs into crop and livestock systems",
+    "difficulty": "medium",
+    "explanation": "Agroforestry combines trees with crops or livestock on the same land. It improves biodiversity, stores carbon, prevents soil erosion, and often increases farm productivity."
+  },
+  {
+    "question": "Which type of plastic is most commonly accepted by recycling programs?",
+    "options": ["Type 1 (PET) and Type 2 (HDPE)", "Type 3 (PVC)", "Type 6 (Polystyrene)", "Type 7 (Other)"],
+    "answer": "Type 1 (PET) and Type 2 (HDPE)",
+    "difficulty": "medium",
+    "explanation": "PET (water bottles) and HDPE (milk jugs) are the most widely recycled plastics. Many other plastic types contaminate recycling streams — always check the number on the bottom before tossing it in the bin."
+  },
+  {
+    "question": "What does 'net zero' mean in the context of climate change?",
+    "options": ["Producing zero waste in manufacturing", "Balancing the amount of greenhouse gases emitted with the amount removed", "Using zero fossil fuels in transportation", "Achieving zero pollution in waterways"],
+    "answer": "Balancing the amount of greenhouse gases emitted with the amount removed",
+    "difficulty": "medium",
+    "explanation": "Net zero means that any greenhouse gases a country, company, or person emits are balanced by an equivalent amount being removed from the atmosphere, resulting in no net addition to climate change."
+  },
+  {
+    "question": "What is the Paris Agreement?",
+    "options": ["A trade deal between European nations", "An international treaty to limit global temperature rise", "A law banning single-use plastics in France", "A global fund for ocean cleanup projects"],
+    "answer": "An international treaty to limit global temperature rise",
+    "difficulty": "medium",
+    "explanation": "The Paris Agreement, signed in 2015, is a global commitment by nearly 200 countries to limit warming to 1.5–2°C above pre-industrial levels by cutting greenhouse gas emissions."
+  },
+  {
+    "question": "What is the albedo effect and how does it relate to climate change?",
+    "options": ["How forests absorb rainfall — losing forests causes flooding", "How reflective surfaces bounce solar energy back — losing ice darkens Earth and absorbs more heat", "How ocean currents distribute heat — warming oceans slow circulation", "How soil stores carbon — degraded soil releases CO2"],
+    "answer": "How reflective surfaces bounce solar energy back — losing ice darkens Earth and absorbs more heat",
+    "difficulty": "hard",
+    "explanation": "Ice and snow reflect up to 90% of sunlight back into space. As Arctic ice melts, it exposes darker ocean water that absorbs heat instead, creating a feedback loop that accelerates warming."
+  },
+  {
+    "question": "What is eutrophication and what causes it?",
+    "options": ["Drought caused by excessive groundwater extraction", "Oxygen depletion in water bodies caused by excess nutrients from fertilizer runoff", "Soil erosion caused by deforestation on hillsides", "Air pollution caused by methane from landfills"],
+    "answer": "Oxygen depletion in water bodies caused by excess nutrients from fertilizer runoff",
+    "difficulty": "hard",
+    "explanation": "Fertilizers running into rivers and lakes cause algae to bloom explosively. When the algae die, bacteria decompose them and consume oxygen, creating dead zones where fish and other life cannot survive."
+  },
+  {
+    "question": "Which gas released by livestock is a more potent short-term greenhouse gas than CO2?",
+    "options": ["Nitrogen", "Oxygen", "Methane", "Hydrogen"],
+    "answer": "Methane",
+    "difficulty": "hard",
+    "explanation": "Methane from livestock digestion is about 80 times more potent than CO2 over a 20-year period, though it breaks down faster. Livestock farming accounts for roughly 14.5% of global greenhouse gas emissions."
+  },
+  {
+    "question": "What is the concept of a circular economy?",
+    "options": ["An economy where money circulates only within national borders", "A system where products are designed to be reused, repaired, and recycled indefinitely", "A financial model for funding green energy projects globally", "An agricultural system where crops are rotated in circles to prevent soil depletion"],
+    "answer": "A system where products are designed to be reused, repaired, and recycled indefinitely",
+    "difficulty": "hard",
+    "explanation": "A circular economy eliminates waste by keeping materials in use as long as possible. Instead of make-use-throw, products are designed to be taken apart, repaired, or recycled into new products."
+  },
+  {
+    "question": "What is ocean acidification and what causes it?",
+    "options": ["Saltwater becoming fresher due to glacier melt", "Oceans becoming more acidic as they absorb excess CO2 from the atmosphere", "Toxic chemical runoff lowering ocean pH near coastlines", "Volcanic activity releasing acid into deep ocean water"],
+    "answer": "Oceans becoming more acidic as they absorb excess CO2 from the atmosphere",
+    "difficulty": "hard",
+    "explanation": "Oceans absorb about 30% of human CO2 emissions, forming carbonic acid. Since industrialization, ocean pH has dropped by 0.1 units — a 26% increase in acidity that dissolves the shells of corals and shellfish."
+  },
+  {
+    "question": "What is the Keeling Curve?",
+    "options": ["A graph showing rising sea levels since 1950", "A continuous record of atmospheric CO2 concentrations since 1958", "A model predicting future glacier retreat rates", "A chart showing global average temperature rise over 200 years"],
+    "answer": "A continuous record of atmospheric CO2 concentrations since 1958",
+    "difficulty": "hard",
+    "explanation": "The Keeling Curve, started by scientist Charles Keeling, is the longest continuous measurement of CO2 in the atmosphere. It shows a steady, undeniable rise from 315 ppm in 1958 to over 420 ppm today."
+  },
+  {
+    "question": "What is embodied carbon?",
+    "options": ["The CO2 stored inside living trees and plants", "Emissions produced during the manufacturing and construction of a product or building", "Carbon captured underground by geological formations", "The carbon released when fossil fuels are burned for electricity"],
+    "answer": "Emissions produced during the manufacturing and construction of a product or building",
+    "difficulty": "hard",
+    "explanation": "Embodied carbon refers to emissions from making, transporting, and assembling materials — before a building is even used. It accounts for 11% of global emissions and is often overlooked in green building discussions."
+  },
+  {
+    "question": "What is permafrost and why does its thawing matter for climate change?",
+    "options": ["Frozen ocean water — thawing raises sea levels globally", "Permanently frozen ground — thawing releases trapped methane and CO2", "Ice sheets on mountain peaks — thawing disrupts freshwater supplies", "Frozen soil in farmland — thawing destroys agricultural productivity"],
+    "answer": "Permanently frozen ground — thawing releases trapped methane and CO2",
+    "difficulty": "hard",
+    "explanation": "Permafrost covers about 25% of the Northern Hemisphere and contains twice as much carbon as is currently in the atmosphere. As it thaws due to warming, it releases stored methane and CO2, accelerating climate change in a dangerous feedback loop."
+  },
+  {
+    "question": "What is the difference between weather and climate?",
+    "options": ["Weather is global, climate is local", "Weather is short-term atmospheric conditions, climate is long-term patterns", "Weather is measured in decades, climate is measured in days", "Weather affects oceans, climate affects land"],
+    "answer": "Weather is short-term atmospheric conditions, climate is long-term patterns",
+    "difficulty": "easy",
+    "explanation": "Weather is what's happening outside today — rain, sunshine, wind. Climate is the average pattern of weather in a region over 30+ years. Climate change refers to long-term shifts in these patterns, not just one hot day."
+  },
+  {
+    "question": "Why is biodiversity important for ecosystems?",
+    "options": ["It makes ecosystems look more colorful and attractive", "It provides stability, resilience, and essential services like pollination and clean water", "It increases the number of species humans can hunt and fish", "It makes ecosystems easier to manage and control"],
+    "answer": "It provides stability, resilience, and essential services like pollination and clean water",
+    "difficulty": "medium",
+    "explanation": "Biodiverse ecosystems are more resilient to disease, drought, and climate change. They provide services we depend on — clean air, water filtration, pollination of crops, and natural pest control — all for free."
+  },
+  {
+    "question": "What is a 'zero waste' lifestyle?",
+    "options": ["Producing absolutely no trash whatsoever", "Aiming to send as little waste as possible to landfill through reducing, reusing, and composting", "Only buying products with zero packaging", "Living entirely off the grid with no consumer goods"],
+    "answer": "Aiming to send as little waste as possible to landfill through reducing, reusing, and composting",
+    "difficulty": "easy",
+    "explanation": "Zero waste is a goal, not a perfect standard. It means rethinking consumption habits — buying secondhand, composting food scraps, refusing unnecessary packaging — to divert waste from landfills as much as possible."
+  },
+  {
+    "question": "What is an ecological footprint?",
+    "options": ["The physical footprint of a factory on its surrounding land", "A measure of how much land and resources a person's lifestyle requires", "The damage left behind after a natural disaster", "The area of forest destroyed by a company each year"],
+    "answer": "A measure of how much land and resources a person's lifestyle requires",
+    "difficulty": "medium",
+    "explanation": "Your ecological footprint measures how much land and sea area is needed to support your consumption and absorb your waste. Currently, humanity uses about 1.7 Earths worth of resources per year."
+  },
+  {
+    "question": "Which everyday action has the single largest impact on reducing your personal carbon footprint?",
+    "options": ["Recycling regularly", "Switching to a plant-based diet", "Unplugging devices when not in use", "Buying carbon-neutral products"],
+    "answer": "Switching to a plant-based diet",
+    "difficulty": "hard",
+    "explanation": "Research shows that shifting to a plant-based diet can reduce an individual's food-related carbon footprint by up to 73%. This is because meat production — especially beef — requires enormous land, water, and generates high methane emissions."
+  },
+  {
+    "question": "What is the role of mangrove forests in sustainability?",
+    "options": ["They produce a large share of the world's oxygen supply", "They store carbon, protect coastlines, and support marine biodiversity", "They filter air pollution in tropical cities", "They regulate rainfall patterns across entire continents"],
+    "answer": "They store carbon, protect coastlines, and support marine biodiversity",
+    "difficulty": "hard",
+    "explanation": "Mangroves store up to 10 times more carbon per hectare than tropical forests, protect coastlines from storms, and serve as nurseries for fish. Losing them accelerates climate change and coastal erosion simultaneously."
+  },
+  {
+    "question": "What does 'upcycling' mean?",
+    "options": ["Recycling materials into lower-quality products", "Creatively reusing waste materials to create something of higher value", "Sending used products to other countries for recycling", "Upgrading appliances to more energy-efficient models"],
+    "answer": "Creatively reusing waste materials to create something of higher value",
+    "difficulty": "easy",
+    "explanation": "Upcycling transforms waste or unwanted items into something better — like turning old jeans into a tote bag or wine bottles into lamps. Unlike recycling, it requires no industrial processing and keeps items out of landfill."
+  },
+  {
+    "question": "What is environmental justice?",
+    "options": ["Laws that punish companies for polluting national parks", "The fair treatment of all people regardless of race or income in environmental policies", "International courts that prosecute climate change denial", "Policies that prioritize wilderness preservation over human development"],
+    "answer": "The fair treatment of all people regardless of race or income in environmental policies",
+    "difficulty": "hard",
+    "explanation": "Environmental justice recognizes that low-income communities and communities of color often bear the greatest burden of pollution and climate impacts while contributing least to the problem. Sustainability must address these inequalities to be truly effective."
+  }
+]

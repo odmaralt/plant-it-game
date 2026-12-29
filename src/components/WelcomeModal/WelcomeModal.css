@@ -1,0 +1,28 @@
+#pixel-btn {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    color: #2a2d00;
+    background: #e8cf74;
+    border: 2px solid #b39e4f;
+    outline: none;
+    cursor: pointer;
+    padding: 12px 20px;
+    box-shadow:
+        0 5px 0 #b39e4f,
+        5px 0 0 #b39e4f,
+        5px 5px 0 #b39e4f,
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    transition: box-shadow 0.05s, transform 0.05s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 7px;
+}
+
+#pixel-btn:hover {
+    background: #ffe790;
+}
+
+#pixel-btn:active {
+    box-shadow: none;
+    transform: translate(5px, 5px);
+}
